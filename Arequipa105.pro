@@ -1,0 +1,12 @@
+QT += core gui widgets
+CONFIG += thread
+lessThan(QT_MAJOR_VERSION, 6): CONFIG += c++2a
+else: CONFIG += c++20
+CONFIG -= app_bundle
+TARGET = Arequipa105
+TEMPLATE = app
+QMAKE_CXXFLAGS += -Wall -Wextra -Wpedantic
+INCLUDEPATH += include
+HEADERS += include/dominio.h include/central.h include/motor.h include/ventana.h
+SOURCES += src/dominio.cpp src/central.cpp src/motor.cpp src/ventana.cpp src/main.cpp
+RESOURCES += resources/arequipa.qrc
